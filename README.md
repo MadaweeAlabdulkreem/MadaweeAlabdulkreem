@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hello, I’m Madawee 👋
 
-<!--
-**MadaweeAlabdulkreem/MadaweeAlabdulkreem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Computer Science graduate with a strong interest in building intelligent systems using machine learning and deep learning. I’ve worked on projects in NLP and computer vision, with a focus on real-world model performance.
 
-Here are some ideas to get you started:
+I enjoy exploring different problem-solving approaches, comparing model behaviors, and improving performance through experimentation and evaluation. I also have experience transforming ideas into practical applications, supported by my background in UI/UX design and full-stack development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💡 Tech Stack
+
+**Languages**  
+Python, Java  
+
+**Frontend**  
+HTML, CSS, JavaScript  
+
+**AI & Machine Learning**  
+PyTorch, TensorFlow, Keras  
+
+**Backend & Databases**  
+Flask, Node.js, MongoDB, MySQL  
+
+**Design & Tools**  
+Figma, UX/UI Design, FlutterFlow, Git, GitHub  
